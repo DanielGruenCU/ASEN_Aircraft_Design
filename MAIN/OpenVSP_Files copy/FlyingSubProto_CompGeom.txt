@@ -1,0 +1,51 @@
+...Comp Geom...
+9 Num Comps
+14 Total Num Meshes
+11344 Total Num Tris
+
+Theo_Area   Wet_Area   Theo_Vol    Wet_Vol  Name
+  346.390    323.517     91.280     85.918  MainWing1.0.0  
+  346.390    323.517     91.280     85.918  MainWing1.0.0  
+   23.656     22.900      7.585      7.399  Engines        
+   23.656     22.900      7.585      7.399  Engines        
+   10.493      3.797      1.365      0.498  EnginePylon    
+   10.493      3.797      1.365      0.498  EnginePylon    
+   84.194     37.950     24.360     11.066  WingConnector  
+   11.323     10.484      2.151      2.007  Floats         
+   11.323     10.484      2.151      2.007  Floats         
+   86.950     80.132     16.451     15.279  HorizontalStabilizer1.0.0
+   86.950     80.132     16.451     15.279  HorizontalStabilizer1.0.0
+   62.375     45.524     13.862     10.196  VerticalStabilizer1.0.0
+  242.582    210.886    182.903    160.245  MainFuselage   
+   52.228     46.149     58.454     52.053  Aft Fuselage   
+-------------------------------------------------
+ 1399.004   1222.169    517.243    455.761  Totals         
+
+Tag_Theo_Area   Tag_Wet_Area    Tag_Name
+      297.527        274.655    MainWing1.0.0_S_Surf0
+      297.527        274.655    MainWing1.0.0_S_Surf1
+       23.656         22.900    Engines_S_Surf0
+       23.656         22.900    Engines_S_Surf1
+       10.493          3.797    EnginePylon_S_Surf0
+       10.493          3.797    EnginePylon_S_Surf1
+       84.194         37.950    WingConnector_S_Surf0
+       11.323         10.484    Floats_S_Surf0 
+       11.323         10.484    Floats_S_Surf1 
+       70.464         63.646    HorizontalStabilizer1.0.0_S_Surf0
+       70.464         63.646    HorizontalStabilizer1.0.0_S_Surf1
+       51.372         34.520    VerticalStabilizer1.0.0_S_Surf0
+      242.582        210.886    MainFuselage_S_Surf0
+       52.228         46.149    Aft Fuselage_S_Surf0
+       20.334         20.334    MainWing1.0.0_S_Surf0,SS_CONT_0
+       28.529         28.529    MainWing1.0.0_S_Surf0,SS_CONT_1
+       20.334         20.334    MainWing1.0.0_S_Surf1,SS_CONT_0
+       28.529         28.529    MainWing1.0.0_S_Surf1,SS_CONT_1
+       16.486         16.486    HorizontalStabilizer1.0.0_S_Surf0,SS_CONT_0
+       16.486         16.486    HorizontalStabilizer1.0.0_S_Surf1,SS_CONT_0
+       11.003         11.003    VerticalStabilizer1.0.0_S_Surf0,SS_CONT_0
+
+ SS_Theo_Area    SS_Wet_Area    SS_Name
+       40.667         40.667    MainWing1.0.0,SS_CONT_0
+       57.058         57.058    MainWing1.0.0,SS_CONT_1
+       32.972         32.972    HorizontalStabilizer1.0.0,SS_CONT_0
+       11.003         11.003    VerticalStabilizer1.0.0,SS_CONT_0
