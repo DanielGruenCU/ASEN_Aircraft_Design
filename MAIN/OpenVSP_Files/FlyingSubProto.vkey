@@ -1,0 +1,19 @@
+# VSPGEOM v3 Tag Key File
+C:\Users\HP\Documents\GitHub\ASEN_Aircraft_Design\MAIN\OpenVSP_Files\FlyingSubProto.vspgeom
+5
+
+# part#,geom#,surf#,gname,gid,thick,plate,copy#,geomcopy#
+1,2,0,MainWing1.0.0_C,FHGBTOXHJG,0,3,1,3
+2,2,1,MainWing1.0.0_C,FHGBTOXHJG,0,3,2,3
+3,1,0,HorizontalStabilizer1.0.0_C,GTAORTDGRJ,0,3,1,2
+4,1,1,HorizontalStabilizer1.0.0_C,GTAORTDGRJ,0,3,2,2
+5,0,0,VerticalStabilizer1.0.0_C,TBXTSLCASZ,0,3,1,1
+
+5
+
+# tag#,part#,ssname1,ssname2,...,ssid1,ssid2,...
+1,1
+2,2
+3,3
+4,4
+5,5

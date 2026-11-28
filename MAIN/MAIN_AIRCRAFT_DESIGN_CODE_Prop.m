@@ -116,13 +116,13 @@ end
 
 displayFlag=true;
 writeFlag=true;
-W_crew = 450; %lb
-W_pay_fixed = 1600; %lb 1600
+W_crew = 600; %lb
+W_pay_fixed = 1800; %lb 1600
 W_pay_drop = 0; %lb
 W0_guess=10000; % 10000
 MissionProfile_filename="Mission_Profile_Template.xlsx";
 sheetnumber=7; %Mission profile sheet number (Mission_Profile_Template.xlsx)
-ProfileName="Proto";
+ProfileName="Proto (2)";
 % These inputs allow for varaibles to be input as matrixes which can be switched based
 % on the i or iteration number. If only single values leave i as 1.
 %%% From Design Input Tab or OpenVSP Geometry
@@ -131,7 +131,7 @@ ProfileName="Proto";
 Config=1;
 Design_Input.ACType = {'Flying_Boat_Prop','Flying_Boat_Prop'};
 %The options are Jet_Fighter, Jet_Trainer, Jet_Transport, Miliarty_Cargo/Bomber, GA_Single, GA_Twin, Ag_Aircraft, Turboprop_Twin, Flying_Boat, Homebuilt_Metal/wood, Homebuilt_Composite
-Design_Input.M_max = [.23,.23]; % .23
+Design_Input.M_max = [.3,.3]; % .23
 % Wing
 Design_Input.AR_w = [5.37,5.37];
 Design_Input.Sref_w = [300,300];
@@ -159,9 +159,9 @@ Propulsion_Input.eta_b2s = [0.9,0.9];
 %%% OpenVSP file names
 % all the file names that need to be read in (if subsonic all but the first
 % 2 can be left empty)
-file_location = "OpenVSP_Files copy/FlyingSubProtoVSPaeroFiles/"; %if you have a seperate folder where you store all the output OpenVSP files please put them here. If not leave it as ""
-sub_parasite_file_name = {"ParasiteDrag2.0.0.csv","ParasiteDrag2.0.0.csv"};
-sub_aero_file_name = {"FlyingSubProtoThin&Thick2.0.0.polar.xlsx","FlyingSubProtoThin&Thick2.0.0.polar.xlsx"};
+file_location = "OpenVSP_Files/FlyingSubProtoVSPaeroFiles/"; %if you have a seperate folder where you store all the output OpenVSP files please put them here. If not leave it as ""
+sub_parasite_file_name = {"ParasiteDrag3.0.0.csv","ParasiteDrag3.0.0.csv"};
+sub_aero_file_name = {"FlyingSubProtoThin&Thick3.0.0.polar.xlsx","FlyingSubProtoThin&Thick3.0.0.polar.xlsx"};
 
 peakWave_wave_file_name = {"",""};
 peakWave_parasite_file_name = {"",""};
@@ -172,7 +172,7 @@ maxDesign_parasite_file_name = {"",""};
 Requirements_filename="Requirements_Input_Template.xlsx";
 sheetnumber_req=6;
 RequirementName="FlyingSub";
-W_S_range = linspace(20,120,100);
+W_S_range = linspace(20,60,100);
 
 %%%%%%%%%%%%%%%%%%%END INPUTS%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
