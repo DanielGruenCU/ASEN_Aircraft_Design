@@ -109,36 +109,36 @@ clearvars rho a T P nu z % Clear original variables now that they are in a table
 g = 32.2; %Sets constant acceleration of gravity [ft/s^2]
 
 %% Call Wing Geometry Calcuation Function
-Plot_WingGeo_Data = 0; %Set to 0 to suppress plots for this function or 1 to output plots (Fig 100 - 199)
+Plot_WingGeo_Data = 1; %Set to 0 to suppress plots for this function or 1 to output plots (Fig 100 - 199)
 [WingGeo_Data,msgs] = WingGeo(Design_Input,Count,Plot_WingGeo_Data,msgs); %Calculate specific wing geometry from wing configuration parameters
 
 %% Calculations - Lift and Drag
 % Call Wing Lift & Drag Model Function
-Plot_Wing_Data = 0; %Set to 0 to suppress plots for this function or 1 to output plots (Fig 200 - 299)
+Plot_Wing_Data = 1; %Set to 0 to suppress plots for this function or 1 to output plots (Fig 200 - 299)
 [WingLiftModel,AoA,AoA_Count,AirfoilLiftCurve,WingLiftCurve,WingDragCurve,msgs] =...
     WingLiftDrag(Design_Input,Airfoil,Count,Plot_Wing_Data,msgs);
 
 %% Call Parasite Drag Buildup Model Function
-Plot_Parasite_Data = 0; %Set to 0 to suppress plots for this function or 1 to output plots (Fig 300 - 399)
+Plot_Parasite_Data = 1; %Set to 0 to suppress plots for this function or 1 to output plots (Fig 300 - 399)
 [Parasite_Drag_Data,FF_Table,msgs] = ...
     ParasiteDrag(Design_Input,Airfoil,WingGeo_Data,ATMOS,Count,Plot_Parasite_Data,msgs);
 
 %% Call Induced Drag Model Function
-Plot_Induced_Data = 0; %Set to 0 to suppress plots for this function or 1 to output plots (Fig 400 - 499)
+Plot_Induced_Data = 1; %Set to 0 to suppress plots for this function or 1 to output plots (Fig 400 - 499)
 [InducedDrag_Data,msgs] = ...
     InducedDrag(Design_Input,WingLiftModel,WingLiftCurve,WingDragCurve,WingGeo_Data,Count,Plot_Induced_Data,msgs);
 
 %% Call Wave Drag Model Function
-Plot_WaveDrag_Data = 0; %Set to 0 to suppress plots for this function or 1 to output plots (Fig 500 - 599)
+Plot_WaveDrag_Data = 1; %Set to 0 to suppress plots for this function or 1 to output plots (Fig 500 - 599)
 [WaveDrag_Data,msgs] = WaveDrag(Design_Input,Airfoil,InducedDrag_Data,Count,Plot_WaveDrag_Data,Parasite_Drag_Data,msgs);
 
 %% Call Complete Drag Polar Function
-Plot_DragPolar_Data = 0; %Set to 0 to suppress plots for this function or 1 to output plots (Fig 600 - 699)
+Plot_DragPolar_Data = 1; %Set to 0 to suppress plots for this function or 1 to output plots (Fig 600 - 699)
 [DragPolar_Subsonic,DragPolar_Supersonic_Max,DragPolar_Supersonic_Wave_Peak,DragPolar_Model,msgs] = ...
     DragPolar(Parasite_Drag_Data,InducedDrag_Data,WaveDrag_Data,Design_Input,AoA_Count,WingLiftCurve,WingDragCurve,AirfoilLiftCurve,Airfoil,Count,Plot_DragPolar_Data,msgs);
 
 %% Call L/D Analysis Function
-Plot_LD_Data = 0; %Set to 0 to suppress plots for this function or 1 to output plots (Fig 700 - 799)
+Plot_LD_Data = 1; %Set to 0 to suppress plots for this function or 1 to output plots (Fig 700 - 799)
 [LD_sub, LD_super, msgs] = ...
     LD(Design_Input,DragPolar_Subsonic,DragPolar_Supersonic_Max,WingLiftCurve,WingDragCurve,AoA_Count,Count,Plot_LD_Data,msgs);
 
