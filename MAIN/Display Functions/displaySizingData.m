@@ -28,6 +28,20 @@ function  displaySizingData(FLAG,W0,FinalSegmentData,FinalWeightData,IterationDa
             ylabel("Fuel Burn [lbf]")
             title("Fuel Burn over Mission Segments")
             grid on
+        else
+
+            figure
+            BMF_data=FinalWeightData{:,2};
+            BMF_data=str2double(BMF_data);
+            IterationArr = table2array(IterationData);
+
+            batt_mass = IterationArr(end,2) * BMF_data;
+            batt_per = batt_mass/outputTable.("Battery Mass (lb)");
+            bar(batt_per,'Labels',MSN_Profile.legtype(:))
+            xlabel("Mission Segment")
+            ylabel("% of Battery Usage of total Mission")
+            title("Battery Usage over Mission Segments")
+            grid on
         end
     end
 
