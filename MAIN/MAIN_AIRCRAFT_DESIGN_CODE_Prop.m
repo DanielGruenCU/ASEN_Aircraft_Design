@@ -53,9 +53,9 @@
 % 
 % %Sizing Analysis
 % W_crew = 450; %lb
-% W_pay_fixed = 10000; %lb
+% W_pay_fixed = 600; %lb
 % W_pay_drop = 0; %lb
-% W0_guess=16000;
+% W0_guess=10000;
 % config_row=5; %Geometric definition row number not including header (in design configuration spreadsheet file)
 % MissionProfile_filename="Mission_Profile_Template.xlsx";
 % sheetnumber=7; %Mission profile sheet number (Mission_Profile_Template.xlsx)
@@ -149,7 +149,7 @@ Propulsion_Input.TSFC_mil_sl = [0,0]; %TSFC in mil power (lb/hr/lb)
 Propulsion_Input.TA_AB_sl = [0,0]; %Per engine static,uninstalled thrust, w/AB @ s.l.
 Propulsion_Input.TSFC_AB_sl = [0,0]; %TSFC in AB power (lb/hr/lb)
 Propulsion_Input.Install_loss = [.1,.1]; %Installation loss (% in decimal value)
-Propulsion_Input.PA_shp_sl = [603,603]; %Shaft horsepower for prop engine, uninstalled @ s.l.
+Propulsion_Input.PA_shp_sl = [520,520]; %Shaft horsepower for prop engine, uninstalled @ s.l.
 Propulsion_Input.SFC_sl = [0,0]; %SFC (lb/hr/hp)
 Propulsion_Input.Prop_eff = [0.8,0.8]; %Propellor efficiency
 Propulsion_Input.Prop_Dia = [0,0]; %prop diameter in feet, right now only used for turboprop model!
@@ -160,8 +160,8 @@ Propulsion_Input.eta_b2s = [0.9,0.9];
 % all the file names that need to be read in (if subsonic all but the first
 % 2 can be left empty)
 file_location = "OpenVSP_Files/FlyingSubProtoVSPaeroFiles/"; %if you have a seperate folder where you store all the output OpenVSP files please put them here. If not leave it as ""
-sub_parasite_file_name = {"ParasiteDrag3.0.0.csv","ParasiteDrag3.0.0.csv"};
-sub_aero_file_name = {"FlyingSubProtoThin&Thick3.0.0.polar.xlsx","FlyingSubProtoThin&Thick3.0.0.polar.xlsx"};
+sub_parasite_file_name = {"ParasiteDrag1.0.0.csv","ParasiteDrag1.0.0.csv"};
+sub_aero_file_name = {"FlyingSub1.0.0_ThinSet.polar.xlsx","FlyingSub1.0.0_ThinSet.polar.xlsx"};
 
 peakWave_wave_file_name = {"",""};
 peakWave_parasite_file_name = {"",""};
