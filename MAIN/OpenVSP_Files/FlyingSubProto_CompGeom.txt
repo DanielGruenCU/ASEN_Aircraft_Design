@@ -1,22 +1,42 @@
 ...Comp Geom...
-4 Num Comps
-6 Total Num Meshes
-6496 Total Num Tris
+6 Num Comps
+16 Total Num Meshes
+10752 Total Num Tris
 
 Theo_Area   Wet_Area   Theo_Vol    Wet_Vol  Name
-  281.270    262.333    203.920    195.695  CrewCapsule1.0.0
-  319.138    275.098     87.092     77.246  MainWing1.0.0  
-  319.138    275.098     87.092     77.246  MainWing1.0.0  
-   82.937     72.970     15.816     14.318  HorizontalStabilizer1.0.0
-   82.937     72.970     15.816     14.318  HorizontalStabilizer1.0.0
-   57.028     42.819     12.118      9.362  VerticalStabilizer1.0.0
+  281.270    262.333    203.920    196.686  CrewCapsule1.0.0
+  319.138    264.662     87.092     74.692  MainWing1.0.0  
+  319.138    264.662     87.092     74.692  MainWing1.0.0  
+   23.656     14.224      7.585      4.716  Engines        
+   23.656     14.224      7.585      4.716  Engines        
+    4.316      4.307      0.113      0.113  PropGeom       
+    4.316      4.307      0.113      0.113  PropGeom       
+    4.316      4.307      0.113      0.113  PropGeom       
+    4.316      4.307      0.113      0.113  PropGeom       
+    4.316      4.307      0.113      0.113  PropGeom       
+    4.316      4.307      0.113      0.113  PropGeom       
+    4.316      4.307      0.113      0.113  PropGeom       
+    4.316      4.307      0.113      0.113  PropGeom       
+   82.937     72.970     15.816     14.391  HorizontalStabilizer1.0.0
+   82.937     72.970     15.816     14.391  HorizontalStabilizer1.0.0
+   57.028     42.819     12.118      9.410  VerticalStabilizer1.0.0
 -------------------------------------------------
- 1142.448   1001.289    421.855    388.187  Totals         
+ 1224.285   1043.316    437.928    394.598  Totals         
 
 Tag_Theo_Area   Tag_Wet_Area    Tag_Name
       281.270        262.333    CrewCapsule1.0.0_S_Surf0
-      287.903        251.620    MainWing1.0.0_S_Surf0
-      287.903        251.620    MainWing1.0.0_S_Surf1
+      287.903        241.183    MainWing1.0.0_S_Surf0
+      287.903        241.183    MainWing1.0.0_S_Surf1
+       23.656         14.224    Engines_S_Surf0
+       23.656         14.224    Engines_S_Surf1
+        4.316          4.307    PropGeom_S_Surf0
+        4.316          4.307    PropGeom_S_Surf1
+        4.316          4.307    PropGeom_S_Surf2
+        4.316          4.307    PropGeom_S_Surf3
+        4.316          4.307    PropGeom_S_Surf4
+        4.316          4.307    PropGeom_S_Surf5
+        4.316          4.307    PropGeom_S_Surf6
+        4.316          4.307    PropGeom_S_Surf7
        67.359         57.392    HorizontalStabilizer1.0.0_S_Surf0
        67.359         57.392    HorizontalStabilizer1.0.0_S_Surf1
        46.968         34.722    VerticalStabilizer1.0.0_S_Surf0

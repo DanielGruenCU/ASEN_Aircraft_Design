@@ -160,7 +160,7 @@ Propulsion_Input.eta_b2s = [0.9,0.9];
 % all the file names that need to be read in (if subsonic all but the first
 % 2 can be left empty)
 file_location = "OpenVSP_Files/FlyingSubProtoVSPaeroFiles/"; %if you have a seperate folder where you store all the output OpenVSP files please put them here. If not leave it as ""
-sub_parasite_file_name = {"ParasiteDrag1.0.0.csv","ParasiteDrag1.0.0.csv"};
+sub_parasite_file_name = {"ParasiteDrag1.0.0 (2).csv","ParasiteDrag1.0.0 (2).csv"};
 sub_aero_file_name = {"FlyingSub1.0.0_ThinSet.polar.xlsx","FlyingSub1.0.0_ThinSet.polar.xlsx"};
 
 peakWave_wave_file_name = {"",""};

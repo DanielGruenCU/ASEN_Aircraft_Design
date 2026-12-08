@@ -1,0 +1,24 @@
+PARASITE DRAG BUILD UP DATA 
+
+Mach, Altitude (ft), Vinf (Mach), S_ref (ft^2)
+0.180000, 10000.000000, 0.180000, 326.244000 
+
+Temp (F), Pressure (lbf/ft^2), Density (slug/ft^3) 
+23.338400, 1455.331432, 0.001755 
+
+Lam Cf Eqn, Turb Cf Eqn 
+Laminar Blasius, Spalding-Chi Explicit Empirical Fit 
+
+Component Name,S_wet (ft^2),L_ref (ft),t/c or d/l,FF,FF Eqn Type,Re,% Lam,Cf,Q (Interference Factor),f (ft^2),Cd,% Total 
+CrewCapsule1.0.0,262.332872, 30.033315, 7.780135,1.083985, Hoerner Streamlined Body,28927149.131292, 0.000000,0.002506, 1.000000,0.712752, 0.002185, 15.072205 
+MainWing1.0.0,529.323426, 7.957060, 0.121388,1.255803, Hoerner,7663991.662093, 20.000000,0.002484, 1.300000,2.146694, 0.006580, 45.395041 
+Engines,28.447082, 6.000000, 3.689037,1.351131, Hoerner Streamlined Body,5779012.264853, 0.000000,0.003225, 1.100000,0.136341, 0.000418, 2.883144 
+PropGeom,34.453096, 0.633431, 0.500000,5.750000, Hoerner,610100.880013, 0.000000,0.004807, 1.000000,0.952337, 0.002919, 20.138588 
+HorizontalStabilizer1.0.0,145.939736, 5.918660, 0.099918,1.205817, Hoerner,5700668.394091, 0.000000,0.003232, 1.080000,0.614262, 0.001883, 12.989487 
+VerticalStabilizer1.0.0,42.819325, 7.181779, 0.099918,1.205817, Hoerner,6917264.906269, 0.000000,0.003131, 1.030000,0.166531, 0.000510, 3.521535 
+
+Excrescences, Type, Input
+
+ , , , , , , , , , Geometry Sub-Total:, 4.728918, 0.014495, 100.000000 
+ , , , , , , , , , Excrescence Sub-Total:, 0.000000, 0.000000, 0.000000 
+ , , , , , , , , , Totals:, 4.728918, 0.014495, 100.000000 
